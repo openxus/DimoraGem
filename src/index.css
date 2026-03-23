@@ -1,0 +1,259 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&family=Josefin+Sans:ital,wght@0,100;0,300;0,400;1,300&display=swap');
+
+/* ─── Tailwind v4 Theme ───────────────────────────────────────────── */
+@theme {
+  --color-brand-gold: #d4af35;
+  --color-brand-dark: #000000;
+  --color-brand-light: #ffffff;
+
+  --font-manrope: 'Manrope', sans-serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+
+  --radius-custom: 4px;
+}
+
+/* ─── Base ────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ─── Custom Cursor ───────────────────────────────────────────────── */
+*, *::before, *::after { cursor: none !important; }
+
+#cursor-dot {
+  position: fixed;
+  top: 0; left: 0;
+  width: 8px; height: 8px;
+  background: #d4af35;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease, width 0.2s ease, height 0.2s ease, opacity 0.2s ease;
+}
+
+#cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  width: 36px; height: 36px;
+  border: 1px solid rgba(212, 175, 53, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99998;
+  transform: translate(-50%, -50%);
+  transition: transform 0.12s ease, width 0.25s ease, height 0.25s ease, border-color 0.2s ease;
+}
+
+body:has(a:hover) #cursor-dot,
+body:has(button:hover) #cursor-dot {
+  width: 12px; height: 12px;
+}
+
+body:has(a:hover) #cursor-ring,
+body:has(button:hover) #cursor-ring {
+  width: 52px; height: 52px;
+  border-color: rgba(212, 175, 53, 0.8);
+}
+
+/* ─── Preloader ───────────────────────────────────────────────────── */
+@keyframes preloaderPulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50%      { opacity: 1;   transform: scale(1.06); }
+}
+
+@keyframes shimmerBar {
+  0%   { left: -50%; }
+  100% { left: 100%; }
+}
+
+/* ─── Animations ──────────────────────────────────────────────────── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logoPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 6px rgba(212, 175, 53, 0));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 14px rgba(212, 175, 53, 0.6));
+    transform: scale(1.04);
+  }
+}
+
+@keyframes logoShimmer {
+  0% { opacity: 0.85; }
+  50% { opacity: 1; }
+  100% { opacity: 0.85; }
+}
+
+.animate-logo {
+  animation: logoPulse 3s ease-in-out infinite, logoShimmer 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes flipCard {
+  0%, 40%   { transform: rotateY(0deg); }
+  50%, 90%  { transform: rotateY(180deg); }
+  100%      { transform: rotateY(0deg); }
+}
+
+.animate-flip-card {
+  animation: flipCard 6s ease-in-out infinite;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+
+@keyframes serviceImgReveal {
+  from {
+    opacity: 0;
+    transform: translateX(40px) scale(1.08);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes kenBurns {
+  0%   { transform: scale(1)    translateX(0)    translateY(0); }
+  33%  { transform: scale(1.06) translateX(-1%)  translateY(-1%); }
+  66%  { transform: scale(1.04) translateX(1%)   translateY(1%); }
+  100% { transform: scale(1)    translateX(0)    translateY(0); }
+}
+
+.animate-service-img {
+  animation:
+    serviceImgReveal 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards,
+    kenBurns 8s ease-in-out 0.6s infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(100vw); }
+  to   { transform: translateX(-100%); }
+}
+
+.animate-marquee-slide {
+  animation: marquee 20s linear infinite;
+  width: max-content;
+}
+
+.josefin-text {
+  font-family: 'Josefin Sans', sans-serif !important;
+  letter-spacing: 0.03em;
+}
+
+.animate-drop-in {
+  opacity: 0;
+  animation: dropIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* ─── Scroll Reveal ───────────────────────────────────────────────── */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal.scroll-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal-left.scroll-revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.scroll-reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal-right.scroll-revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@keyframes fingerPoint {
+  0%, 100% { transform: translateX(0); }
+  50%       { transform: translateX(6px); }
+}
+
+/* ─── Testimonial Card Drop-in ────────────────────────────────────── */
+.testimonial-card {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.testimonial-card.testimonial-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── 3D Card Hover Effect ────────────────────────────────────────── */
+.hover-3d-card {
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.hover-3d-card:hover {
+  transform: translateY(-10px) rotateX(2deg) rotateY(2deg);
+  box-shadow: 0 20px 40px rgba(212, 175, 53, 0.15);
+}
