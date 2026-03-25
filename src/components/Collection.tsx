@@ -72,7 +72,7 @@ const Collection = () => {
   return (
     <section className="py-12 px-6 bg-brand-dark relative overflow-hidden" id="collection">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-        <img src="/src/assets/logo.png" alt="" className="w-[70%] max-w-2xl opacity-5 select-none" />
+        <img src="/logo.png" alt="" className="w-[70%] max-w-2xl opacity-5 select-none" />
       </div>
       <div className="max-w-7xl mx-auto">
         <div ref={headingRef as React.RefObject<HTMLDivElement>} className="scroll-reveal text-center mb-16">

@@ -15,7 +15,7 @@ const Preloader = ({ onDone }: { onDone: () => void }) => {
       style={{ opacity: fading ? 0 : 1, transition: 'opacity 0.6s ease', pointerEvents: fading ? 'none' : 'auto' }}
     >
       <img
-        src="/src/assets/logo.png"
+        src="/logo.png"
         alt="Dimora Gems"
         className="h-24 w-auto mb-6"
         style={{ animation: 'preloaderPulse 1.2s ease-in-out infinite' }}

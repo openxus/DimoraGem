@@ -7,7 +7,7 @@ const services = [
     description: 'We offer a curated selection of certified precious metals and mineral resources, sourced with integrity, precision, and global standards in mind. Designed for collectors, investors, and industrial buyers, our portfolio reflects both value and authenticity.',
     list: ['Gold', 'Silver', 'Columbite', 'Bismuth Ochre', 'Galena (Lead Ore)', 'Zinc Ore', 'Chalcopyrite', 'Manganese Ore', 'Nickel Ore', 'Iron Ore', 'Wolframite', 'Tantalite', 'Pyrite', 'Hematite', 'Limonite', 'Copper Ore', 'Rutile'],
     footer: 'Each material is carefully vetted to ensure quality, traceability, and long-term value.',
-    image: '/src/assets/Dimora Raw/copper ore.jpeg',
+    image: '/Dimora Raw/copper ore.jpeg',
   },
   {
     number: 2,
@@ -15,7 +15,7 @@ const services = [
     description: 'At Dimora Gems, gemstones are more than beauty — they are assets. Each stone we offer is ethically sourced, expertly graded, and backed by decades of geological knowledge.',
     list: ['Blue Sapphire', 'Ruby', 'Emerald', 'Tourmaline', 'Aquamarine', 'Amethyst', 'Rose Quartz', 'Citrine', 'Smokey Quartz', 'Red Jasper', 'Agate', 'Jasper', 'Blue Topaz', 'Garnet', 'Tanzanite', 'Moonstone', 'Opal'],
     footer: 'Every gemstone is traceable to its source and available in both raw and finished form.',
-    image: '/src/assets/Dimora img/gemstone.jpeg',
+    image: '/Dimora img/gemstone.jpeg',
   },
   {
     number: 3,
@@ -23,7 +23,7 @@ const services = [
     description: 'Beyond beauty lies utility. Dimora Gems supplies a comprehensive range of industrial minerals that power manufacturing, construction, electronics, and energy sectors globally.',
     list: ['Beryllium Ore', 'Kyanite', 'Spodumene', 'Lepidolite Ore', 'Biotite Mica', 'Lime Stone', 'Graphite', 'Kaoline', 'Talc', 'Flourite', 'Muscovite Mica', 'Gypsum', 'Quartzite', 'Industrial Tourmaline'],
     footer: 'From small-scale procurement to bulk industrial supply — backed by expert knowledge and reliable logistics.',
-    image: '/src/assets/Dimora Raw/Graphite.jpg',
+    image: '/Dimora Raw/Graphite.jpg',
   },
   {
     number: 4,
@@ -31,7 +31,7 @@ const services = [
     description: 'Dimora Gems bridges the gap between African mineral wealth and global demand. We handle the full export process — from documentation and compliance to logistics and delivery — ensuring your shipment arrives on time, in full, and within international trade regulations.',
     list: [],
     footer: '',
-    image: '/src/assets/Dimora img/export.jpg',
+    image: '/Dimora img/export.jpg',
   },
   {
     number: 5,
@@ -39,7 +39,7 @@ const services = [
     description: 'Not sure where to start? Our consultancy service puts decades of industry expertise at your disposal. Whether you need guidance on gemstone valuation, mineral investment strategy, or market entry — our team provides clear, actionable advice tailored to your goals.',
     list: [],
     footer: '',
-    image: '/src/assets/Dimora img/consultancy.jpg',
+    image: '/Dimora img/consultancy.jpg',
   },
 ];
 

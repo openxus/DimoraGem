@@ -30,7 +30,7 @@ export const products: Product[] = [
       gemType: 'Gemstone',
       detail: 'PRECISION CUT • ETHICALLY SOURCED',
       category: 'finished' as const,
-      image: i < 62 ? `/src/assets/Dimora img/img${num}.jpeg` : '',
+      image: i < 62 ? `/Dimora img/img${num}.jpeg` : '',
     };
   }),
   {
@@ -40,7 +40,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/amethyst.jpeg',
+    image: '/Dimora Raw/amethyst.jpeg',
   },
   {
     id: '065',
@@ -49,7 +49,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/black tourmaline.jpeg',
+    image: '/Dimora Raw/black tourmaline.jpeg',
   },
   {
     id: '066',
@@ -58,7 +58,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/branded amethyst.jpeg',
+    image: '/Dimora Raw/branded amethyst.jpeg',
   },
   {
     id: '067',
@@ -67,7 +67,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL MINERAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/copper ore.jpeg',
+    image: '/Dimora Raw/copper ore.jpeg',
   },
   {
     id: '068',
@@ -76,7 +76,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/flourite.jpeg',
+    image: '/Dimora Raw/flourite.jpeg',
   },
   {
     id: '069',
@@ -85,7 +85,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL STONE • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/jasper.jpeg',
+    image: '/Dimora Raw/jasper.jpeg',
   },
   {
     id: '070',
@@ -94,7 +94,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/kunzite.jpeg',
+    image: '/Dimora Raw/kunzite.jpeg',
   },
   {
     id: '071',
@@ -103,7 +103,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL MINERAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/lepidolite ore.jpeg',
+    image: '/Dimora Raw/lepidolite ore.jpeg',
   },
   {
     id: '072',
@@ -112,7 +112,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/smokey quartz.jpeg',
+    image: '/Dimora Raw/smokey quartz.jpeg',
   },
   {
     id: '073',
@@ -121,7 +121,7 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL CRYSTAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/spodumene.jpeg',
+    image: '/Dimora Raw/spodumene.jpeg',
   },
   {
     id: '074',
@@ -130,6 +130,6 @@ export const products: Product[] = [
     gemType: 'Raw Stone',
     detail: 'NATURAL MINERAL • UNPOLISHED',
     category: 'raw',
-    image: '/src/assets/Dimora Raw/talc.jpeg',
+    image: '/Dimora Raw/talc.jpeg',
   },
 ];

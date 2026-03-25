@@ -15,7 +15,7 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 w-full z-50 bg-brand-dark/80 backdrop-blur-md border-b border-brand-gold/20">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <img src="/src/assets/logo.png" alt="Dimora Gems" className="h-20 w-auto animate-logo" />
+        <img src="/logo.png" alt="Dimora Gems" className="h-20 w-auto animate-logo" />
 
         {/* Desktop links */}
         <div className="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium border border-brand-gold/40 rounded-full px-8 py-2">
