@@ -15,7 +15,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 mb-16">
         {/* Brand */}
         <div className="col-span-1 md:col-span-2">
-          <img src="/src/assets/logo.png" alt="Dimora Gems" className="h-28 w-auto mb-6 animate-logo" />
+          <img src="/logo.png" alt="Dimora Gems" className="h-28 w-auto mb-6 animate-logo" />
           <p className="text-gray-500 max-w-sm leading-relaxed mb-8">
             The ultimate destination for rare gemstones and bespoke jewelry design. Crafting luxury
             that transcends generations.

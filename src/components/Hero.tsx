@@ -32,7 +32,7 @@ const Hero = () => {
           muted
           loop
           playsInline
-          poster="/src/assets/hero-bg.jpg"
+          poster="/hero-bg.jpg"
           className="absolute inset-0 w-full h-full opacity-40"
           style={{ objectFit: 'cover', objectPosition: 'center', width: '100%', height: '100%' }}
         >

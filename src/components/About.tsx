@@ -9,7 +9,7 @@ const About = () => {
     <section className="py-12 px-0 md:px-6 bg-white text-brand-dark relative overflow-hidden" id="about">
       {/* Background logo watermark */}
       <div className="absolute inset-0 flex items-start justify-center pointer-events-none pt-4 md:items-center md:justify-start">
-        <img src="/src/assets/logo.png" alt="" className="w-[80%] max-w-xs md:w-[50%] md:max-w-lg select-none" style={{ filter: 'brightness(0)', opacity: 0.07 }} />
+        <img src="/logo.png" alt="" className="w-[80%] max-w-xs md:w-[50%] md:max-w-lg select-none" style={{ filter: 'brightness(0)', opacity: 0.07 }} />
       </div>
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center relative z-10">
         <div ref={textRef as React.RefObject<HTMLDivElement>} className="scroll-reveal space-y-6 px-6 md:px-0">
@@ -34,10 +34,10 @@ const About = () => {
         <div ref={imgRef as React.RefObject<HTMLDivElement>} className="scroll-reveal relative w-full md:w-2/3 lg:w-3/4 mx-auto" style={{ perspective: '1000px', transitionDelay: '0.2s' }}>
           <div className="animate-flip-card w-full aspect-square">
             <div className="flip-front">
-              <img alt="Craftsmanship" className="w-full h-full object-cover" src="/src/assets/heritage.png" />
+              <img alt="Craftsmanship" className="w-full h-full object-cover" src="/heritage.png" />
             </div>
             <div className="flip-back">
-              <img alt="Heritage Gems" className="w-full h-full object-cover" src="/src/assets/heritage2.jpg" />
+              <img alt="Heritage Gems" className="w-full h-full object-cover" src="/heritage2.jpg" />
             </div>
           </div>
         </div>

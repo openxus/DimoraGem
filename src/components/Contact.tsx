@@ -69,7 +69,7 @@ const ContactCard = ({ card, i }: { card: typeof contactCards[0]; i: number }) =
 const Contact = () => (
   <section className="py-12 px-6 text-center relative overflow-hidden" id="contact">
     <div className="absolute inset-0 z-0">
-      <img src="/src/assets/hero-bg.jpg" alt="" className="w-full h-full object-cover opacity-20" />
+      <img src="/hero-bg.jpg" alt="" className="w-full h-full object-cover opacity-20" />
       <div className="absolute inset-0 bg-brand-dark/70" />
     </div>
     <div className="relative z-10 max-w-3xl mx-auto">
